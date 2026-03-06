@@ -3,9 +3,6 @@
 ### Data Engineer focused on data pipelines
 
 
-
----
-
 ## About Me
 
 I design and build **data pipelines that move, transform, and serve data reliably**.
@@ -153,5 +150,6 @@ Each project focuses on **real data engineering patterns used in production syst
 
 ## Connect
 
-- LinkedIn: https://www.linkedin.com/in/efrem-daniel-a27846328/  
-- Email: Efremdaniel27@gmail.com
+<a href="https://www.linkedin.com/in/efrem-daniel-a27846328/" target="blank">
+  <img src="https://skillicons.dev/icons?i=linkedin" alt"LinkedIn" />
+</a>
